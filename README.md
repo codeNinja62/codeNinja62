@@ -28,6 +28,8 @@ Merged:
 <!-- MERGED:START -->
 | Project | Change | Merged |
 | --- | --- | --- |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(jira): keep line breaks, mentions and links in issue descriptions](https://github.com/generalaction/emdash/pull/3868) | 2026-12-25 |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(projects): name a cloned project when its URL ends in a slash](https://github.com/generalaction/emdash/pull/3865) | 2026-12-25 |
 | [appium/appium-wincore-driver](https://github.com/appium/appium-wincore-driver) | [fix(server): map the InvalidSelector error code to "invalid selector"](https://github.com/appium/appium-wincore-driver/pull/118) | 2026-10-29 |
 | [appium/appium-wincore-driver](https://github.com/appium/appium-wincore-driver) | [fix(element): report unselectable elements as not selected](https://github.com/appium/appium-wincore-driver/pull/119) | 2026-10-29 |
 | [appium/appium-wincore-driver](https://github.com/appium/appium-wincore-driver) | [fix(server): report a closed session window as "no such window"](https://github.com/appium/appium-wincore-driver/pull/107) | 2026-10-29 |
