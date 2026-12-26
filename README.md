@@ -28,6 +28,8 @@ Merged:
 <!-- MERGED:START -->
 | Project | Change | Merged |
 | --- | --- | --- |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(conversations): open chat file links that point at a line range](https://github.com/generalaction/emdash/pull/3990) | 2026-12-26 |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(repository): read scp-style remotes without a user](https://github.com/generalaction/emdash/pull/3986) | 2026-12-26 |
 | [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(jira): keep line breaks, mentions and links in issue descriptions](https://github.com/generalaction/emdash/pull/3868) | 2026-12-25 |
 | [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(projects): name a cloned project when its URL ends in a slash](https://github.com/generalaction/emdash/pull/3865) | 2026-12-25 |
 | [appium/appium-wincore-driver](https://github.com/appium/appium-wincore-driver) | [fix(server): map the InvalidSelector error code to "invalid selector"](https://github.com/appium/appium-wincore-driver/pull/118) | 2026-10-29 |
@@ -43,6 +45,7 @@ In review:
 <!-- OPEN:START -->
 | Project | Change | Opened |
 | --- | --- | --- |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(core): read config files that start with a byte order mark](https://github.com/generalaction/emdash/pull/3995) | 2026-12-26 |
 | [nodejs/node](https://github.com/nodejs/node) | [fs: report errors from recursive watch events](https://github.com/nodejs/node/pull/66792) | 2026-10-16 |
 <!-- OPEN:END -->
 
