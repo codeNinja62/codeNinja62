@@ -28,6 +28,8 @@ Merged:
 <!-- MERGED:START -->
 | Project | Change | Merged |
 | --- | --- | --- |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(exec): end a stopped command's programs on Windows](https://github.com/generalaction/emdash/pull/4026) | 2026-12-28 |
+| [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(pty): make shell setup work in cmd, Git Bash and WSL](https://github.com/generalaction/emdash/pull/4024) | 2026-12-27 |
 | [generalaction/emdash](https://github.com/generalaction/emdash) | [test: fix the most common Windows test failures](https://github.com/generalaction/emdash/pull/4017) | 2026-12-27 |
 | [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(preview-detection): detect servers that listen on every IPv6 address](https://github.com/generalaction/emdash/pull/4011) | 2026-12-26 |
 | [generalaction/emdash](https://github.com/generalaction/emdash) | [fix(terminals): keep route folders in file links](https://github.com/generalaction/emdash/pull/3997) | 2026-12-26 |
